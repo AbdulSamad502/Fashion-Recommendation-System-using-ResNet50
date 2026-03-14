@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+# Virtual environments
+venv/
+env/
+
+# Streamlit cache
+.streamlit/
+
+# Upload folder
+uploads/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Large datasets
+images/
+*.zip
+*.tar
